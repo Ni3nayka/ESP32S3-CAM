@@ -12,7 +12,7 @@ struct Settings {
   String password;
   String resolution = "QXGA";
   unsigned quality = 8;
-  bool grayscale = true;
+  bool grayscale = false;
   String codec = "jpeg";
   unsigned fpsLimit = 0;
 };
